@@ -1,0 +1,1 @@
+export{t as FRONT,n as OFF_PLATES,r as PANES,i as REAR,a as ROWS,o as SCREENS,s as WIPER,c as build,l as drawn,u as loopOn,d as ovalOf,f as shellOf,p as side}from"./mi24v-2G_Xz1kK.js";

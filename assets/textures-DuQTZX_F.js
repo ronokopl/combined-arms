@@ -1,0 +1,1 @@
+var{floor:e,abs:t,max:n,min:r,sin:i,cos:a,round:o}=Math;

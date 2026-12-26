@@ -1,0 +1,1 @@
+export{t as FRAMES,n as OFF_PLATES,r as WINDOWS,i as build,a as drawn,o as inset,s as opening,c as sashOf}from"./ka52-8CUPZgqQ.js";

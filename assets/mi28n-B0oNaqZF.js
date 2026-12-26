@@ -1,0 +1,1 @@
+export{t as OFF_PLATES,n as ROOF,r as build,i as drawn,a as pane,o as stood}from"./mi28n-Bm-JyoQj.js";
