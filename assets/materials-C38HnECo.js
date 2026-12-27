@@ -1,0 +1,1 @@
+export{t as bakeSurfaces,n as createFanMaterial,r as createFlameMaterial,i as createPaneMaterial,a as createShadeMaterial,o as createVehicleMaterial,s as prepareSurfaces}from"./materials-hPDYEQXA.js";
