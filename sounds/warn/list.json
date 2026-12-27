@@ -1,0 +1,690 @@
+{
+	"note": "Written by tools/warn-cut.mjs. seconds: length of the file; loop: s from where to where a tone goes round; made: made anew from the measured tone.",
+	"origin": "Own recordings of the maker of this game.",
+	"loud": -15,
+	"clips": {
+		"us-altitude": {
+			"file": "us-altitude.ogg",
+			"seconds": 1.608,
+			"bytes": 8436,
+			"is": "altitude",
+			"voice": true,
+			"from": "f16-vws",
+			"at": [
+				1.952,
+				3.56
+			]
+		},
+		"us-pull_up": {
+			"file": "us-pull_up.ogg",
+			"seconds": 1.034,
+			"bytes": 5581,
+			"is": "pull up",
+			"voice": true,
+			"from": "f16-vws",
+			"at": [
+				3.884,
+				4.918
+			]
+		},
+		"us-caution": {
+			"file": "us-caution.ogg",
+			"seconds": 1.118,
+			"bytes": 6079,
+			"is": "caution",
+			"voice": true,
+			"from": "f16-vws",
+			"at": [
+				4.95,
+				6.068
+			]
+		},
+		"us-warning": {
+			"file": "us-warning.ogg",
+			"seconds": 0.976,
+			"bytes": 5176,
+			"is": "warning",
+			"voice": true,
+			"from": "f16-vws",
+			"at": [
+				6.074,
+				7.05
+			]
+		},
+		"us-lock": {
+			"file": "us-lock.ogg",
+			"seconds": 1.036,
+			"bytes": 4840,
+			"is": "lock",
+			"voice": true,
+			"from": "f16-vws",
+			"at": [
+				8.572,
+				9.608
+			]
+		},
+		"us-chaff_flare": {
+			"file": "us-chaff_flare.ogg",
+			"seconds": 1.93,
+			"bytes": 9362,
+			"is": "chaff, flare",
+			"voice": true,
+			"from": "f16-vws",
+			"at": [
+				10.02,
+				10.875
+			],
+			"again": 0.22
+		},
+		"us-chaff_flare_out": {
+			"file": "us-chaff_flare_out.ogg",
+			"seconds": 2.736,
+			"bytes": 13548,
+			"is": "chaff, flare, out",
+			"voice": true,
+			"from": "f16-vws",
+			"at": [
+				10.922,
+				12.165
+			],
+			"again": 0.25
+		},
+		"us-chaff_flare_low": {
+			"file": "us-chaff_flare_low.ogg",
+			"seconds": 2.884,
+			"bytes": 14322,
+			"is": "chaff, flare, low",
+			"voice": true,
+			"from": "f16-vws",
+			"at": [
+				12.188,
+				13.505
+			],
+			"again": 0.25
+		},
+		"f15-fire": {
+			"file": "f15-fire.ogg",
+			"seconds": 4.06,
+			"bytes": 23275,
+			"is": "warning, fire",
+			"voice": true,
+			"from": "f15e-betty",
+			"at": [
+				0.05,
+				1.93
+			],
+			"again": 0.3
+		},
+		"f15-engine_fire_left": {
+			"file": "f15-engine_fire_left.ogg",
+			"seconds": 5.136,
+			"bytes": 26881,
+			"is": "warning, engine fire, left",
+			"voice": true,
+			"from": "f15e-betty",
+			"at": [
+				1.99,
+				4.408
+			],
+			"again": 0.3
+		},
+		"f15-engine_fire_right": {
+			"file": "f15-engine_fire_right.ogg",
+			"seconds": 5.14,
+			"bytes": 26322,
+			"is": "warning, engine fire, right",
+			"voice": true,
+			"from": "f15e-betty",
+			"at": [
+				4.458,
+				6.878
+			],
+			"again": 0.3
+		},
+		"f15-altitude": {
+			"file": "f15-altitude.ogg",
+			"seconds": 3.154,
+			"bytes": 15821,
+			"is": "low altitude",
+			"voice": true,
+			"from": "f15e-betty",
+			"at": [
+				10.618,
+				12.045
+			],
+			"again": 0.3
+		},
+		"f15-over_g": {
+			"file": "f15-over_g.ogg",
+			"seconds": 1.716,
+			"bytes": 8669,
+			"is": "over G",
+			"voice": true,
+			"from": "f15e-betty",
+			"at": [
+				14.175,
+				14.908
+			],
+			"again": 0.25
+		},
+		"ru-ahead": {
+			"file": "ru-ahead.ogg",
+			"seconds": 1.086,
+			"bytes": 5695,
+			"is": "Прямо ( ahead )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				10.184,
+				11.27
+			]
+		},
+		"ru-right": {
+			"file": "ru-right.ogg",
+			"seconds": 1.24,
+			"bytes": 6481,
+			"is": "Справа ( right )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				12.334,
+				13.574
+			]
+		},
+		"ru-behind": {
+			"file": "ru-behind.ogg",
+			"seconds": 1.232,
+			"bytes": 6617,
+			"is": "Сзади ( behind )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				14.644,
+				15.876
+			]
+		},
+		"ru-left": {
+			"file": "ru-left.ogg",
+			"seconds": 1.144,
+			"bytes": 6204,
+			"is": "Слева ( left )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				16.92,
+				18.064
+			]
+		},
+		"ru-high": {
+			"file": "ru-high.ogg",
+			"seconds": 1.306,
+			"bytes": 6922,
+			"is": "Выше ( higher )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				19.148,
+				20.454
+			]
+		},
+		"ru-low": {
+			"file": "ru-low.ogg",
+			"seconds": 1.246,
+			"bytes": 6480,
+			"is": "Ниже ( lower )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				21.508,
+				22.754
+			]
+		},
+		"ru-altitude": {
+			"file": "ru-altitude.ogg",
+			"seconds": 1.696,
+			"bytes": 8775,
+			"is": "Высота ( altitude )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				23.854,
+				25.55
+			]
+		},
+		"ru-dangerous_altitude": {
+			"file": "ru-dangerous_altitude.ogg",
+			"seconds": 2.99,
+			"bytes": 15199,
+			"is": "Высота опасная ( dangerous altitude )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				26.628,
+				29.618
+			]
+		},
+		"ru-climb": {
+			"file": "ru-climb.ogg",
+			"seconds": 2.916,
+			"bytes": 16059,
+			"is": "Переведи в набор ( climb )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				43.622,
+				46.538
+			]
+		},
+		"ru-aoa": {
+			"file": "ru-aoa.ogg",
+			"seconds": 3.752,
+			"bytes": 19259,
+			"is": "Предельный угол атаки ( angle of attack at its limit )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				30.686,
+				34.438
+			]
+		},
+		"ru-speed": {
+			"file": "ru-speed.ogg",
+			"seconds": 2.922,
+			"bytes": 15252,
+			"is": "Скорость предельная ( speed at its limit )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				35.524,
+				38.446
+			]
+		},
+		"ru-over_g": {
+			"file": "ru-over_g.ogg",
+			"seconds": 3.038,
+			"bytes": 17709,
+			"is": "Предельная перегрузка ( load at its limit )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				39.524,
+				42.562
+			]
+		},
+		"ru-vibration": {
+			"file": "ru-vibration.ogg",
+			"seconds": 4.604,
+			"bytes": 23536,
+			"is": "Повышенная вибрация двигателя ( engine vibrates )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				58.824,
+				63.428
+			]
+		},
+		"ru-vibration_right": {
+			"file": "ru-vibration_right.ogg",
+			"seconds": 5.454,
+			"bytes": 27809,
+			"is": "Повышенная вибрация правого двигателя ( right engine vibrates )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				64.488,
+				69.942
+			]
+		},
+		"ru-vibration_left": {
+			"file": "ru-vibration_left.ogg",
+			"seconds": 5.514,
+			"bytes": 28142,
+			"is": "Повышенная вибрация левого двигателя ( left engine vibrates )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				70.99,
+				76.504
+			]
+		},
+		"ru-hydraulics": {
+			"file": "ru-hydraulics.ogg",
+			"seconds": 3.466,
+			"bytes": 18008,
+			"is": "Отказ гидросистемы ( hydraulics have failed )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				89.61,
+				93.076
+			]
+		},
+		"ru-check_fuel": {
+			"file": "ru-check_fuel.ogg",
+			"seconds": 3.608,
+			"bytes": 18272,
+			"is": "Проверь запас топлива ( check the fuel )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				98.746,
+				102.354
+			]
+		},
+		"ru-eject": {
+			"file": "ru-eject.ogg",
+			"seconds": 2.342,
+			"bytes": 12254,
+			"is": "Катапультируйся ( eject )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				107.144,
+				109.486
+			]
+		},
+		"ru-engine_failure": {
+			"file": "ru-engine_failure.ogg",
+			"seconds": 2.884,
+			"bytes": 14892,
+			"is": "Отказ двигателя ( engine has failed )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				120.38,
+				123.264
+			]
+		},
+		"ru-engine_failure_left": {
+			"file": "ru-engine_failure_left.ogg",
+			"seconds": 3.576,
+			"bytes": 18615,
+			"is": "Отказ левого двигателя ( left engine has failed )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				145.946,
+				149.522
+			]
+		},
+		"ru-engine_failure_right": {
+			"file": "ru-engine_failure_right.ogg",
+			"seconds": 3.628,
+			"bytes": 18625,
+			"is": "Отказ правого двигателя ( right engine has failed )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				155.426,
+				159.054
+			]
+		},
+		"ru-engine_fire": {
+			"file": "ru-engine_fire.ogg",
+			"seconds": 2.736,
+			"bytes": 14129,
+			"is": "Пожар двигателя ( engine on fire )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				124.318,
+				127.054
+			]
+		},
+		"ru-engine_fire_left": {
+			"file": "ru-engine_fire_left.ogg",
+			"seconds": 3.542,
+			"bytes": 18372,
+			"is": "Пожар левого двигателя ( left engine on fire )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				128.132,
+				131.674
+			]
+		},
+		"ru-engine_fire_right": {
+			"file": "ru-engine_fire_right.ogg",
+			"seconds": 3.674,
+			"bytes": 18312,
+			"is": "Пожар правого двигателя ( right engine on fire )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				132.728,
+				136.402
+			]
+		},
+		"ru-fire": {
+			"file": "ru-fire.ogg",
+			"seconds": 3.684,
+			"bytes": 18824,
+			"is": "Пожар, внимание на табло ( fire, look at the panel )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				165.27,
+				168.954
+			]
+		},
+		"ru-missile": {
+			"file": "ru-missile.ogg",
+			"seconds": 1.504,
+			"bytes": 7894,
+			"is": "Ракета ( missile )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				170.022,
+				171.526
+			]
+		},
+		"ru-drop_flares": {
+			"file": "ru-drop_flares.ogg",
+			"seconds": 2.274,
+			"bytes": 12418,
+			"is": "Сброс ловушек ( drop flares )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				172.63,
+				174.904
+			]
+		},
+		"ru-launch_allowed": {
+			"file": "ru-launch_allowed.ogg",
+			"seconds": 2.478,
+			"bytes": 12761,
+			"is": "Пуск разрешен ( launch allowed )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				203.064,
+				205.542
+			]
+		},
+		"ru-attack_radar": {
+			"file": "ru-attack_radar.ogg",
+			"seconds": 2.776,
+			"bytes": 13673,
+			"is": "Атака БРЛС ( attack, an aircraft radar )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				175.978,
+				177.216
+			],
+			"again": 0.3
+		},
+		"ru-attack_gepard": {
+			"file": "ru-attack_gepard.ogg",
+			"seconds": 2.288,
+			"bytes": 11142,
+			"is": "Атака Гепард ( attack, Gepard )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				180.216,
+				181.21
+			],
+			"again": 0.3
+		},
+		"ru-attack_sam": {
+			"file": "ru-attack_sam.ogg",
+			"seconds": 2.524,
+			"bytes": 12359,
+			"is": "Атака ЗРК ( attack, anti-aircraft missiles )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				183.678,
+				184.79
+			],
+			"again": 0.3
+		},
+		"ru-attack_stinger": {
+			"file": "ru-attack_stinger.ogg",
+			"seconds": 2.388,
+			"bytes": 11878,
+			"is": "Атака Стингер ( attack, Stinger )",
+			"voice": true,
+			"from": "su27-voice",
+			"at": [
+				187.332,
+				188.376
+			],
+			"again": 0.3
+		},
+		"us-lock_tone": {
+			"file": "us-lock_tone.ogg",
+			"seconds": 1.4038,
+			"bytes": 22314,
+			"is": "F-16: a radar follows you ( 955 Hz, 4 a second )",
+			"loop": [
+				0.1,
+				1.303771
+			],
+			"from": "f16-vws",
+			"fit": 0.85
+		},
+		"us-launch_tone": {
+			"file": "us-launch_tone.ogg",
+			"seconds": 1.4,
+			"bytes": 22799,
+			"is": "F-16: a missile is under way ( 1000 Hz, 5 a second )",
+			"loop": [
+				0.1,
+				1.3
+			],
+			"from": "f16-vws",
+			"fit": 0.927
+		},
+		"us-seeker": {
+			"file": "us-seeker.ogg",
+			"seconds": 3.1393,
+			"bytes": 59319,
+			"is": "F-16: own heat seeker searching ( growl at 700 Hz )",
+			"loop": [
+				0.1,
+				3.03925
+			],
+			"from": "f16-vws",
+			"fit": 0.974
+		},
+		"us-seeker_lock": {
+			"file": "us-seeker_lock.ogg",
+			"seconds": 1.6696,
+			"bytes": 29045,
+			"is": "F-16: own heat seeker has a target ( warble at 1400 Hz )",
+			"loop": [
+				0.1,
+				1.569625
+			],
+			"from": "f16-vws",
+			"fit": 0.972
+		},
+		"f15-aoa": {
+			"file": "f15-aoa.ogg",
+			"seconds": 1.58,
+			"bytes": 18421,
+			"is": "F-15: angle of attack at its limit ( 250 Hz, 4.4 a second )",
+			"loop": [
+				0.1,
+				1.48
+			],
+			"from": "f15e-betty",
+			"fit": 0.995
+		},
+		"f15-g_near": {
+			"file": "f15-g_near.ogg",
+			"seconds": 2.07,
+			"bytes": 26645,
+			"is": "F-15: near the load limit ( 900 Hz, two short ones, 2 a second )",
+			"loop": [
+				0.1,
+				1.97
+			],
+			"from": "f15e-betty",
+			"fit": 0.995
+		},
+		"f15-g_over": {
+			"file": "f15-g_over.ogg",
+			"seconds": 2.01,
+			"bytes": 28388,
+			"is": "F-15: at the load limit ( 900 Hz, 7 a second )",
+			"loop": [
+				0.1,
+				1.91
+			],
+			"from": "f15e-betty",
+			"fit": 0.998
+		},
+		"ru-contact": {
+			"file": "ru-contact.ogg",
+			"seconds": 0.52,
+			"bytes": 8851,
+			"is": "Su-27: a radar looks at you ( 400 Hz, half a second )",
+			"made": true
+		},
+		"ru-lock_tone": {
+			"file": "ru-lock_tone.ogg",
+			"seconds": 0.7,
+			"bytes": 14102,
+			"is": "Su-27: a radar follows you ( 800 Hz without a break )",
+			"loop": [
+				0.1,
+				0.6
+			],
+			"made": true
+		},
+		"ru-launch_tone": {
+			"file": "ru-launch_tone.ogg",
+			"seconds": 1.5092,
+			"bytes": 32382,
+			"is": "Su-27: a missile is under way ( 800 Hz, 4.6 a second )",
+			"loop": [
+				0.1,
+				1.409208
+			],
+			"made": true
+		},
+		"us-contact": {
+			"file": "us-contact.ogg",
+			"seconds": 0.16,
+			"bytes": 3527,
+			"is": "F-16: a radar looks at you ( one 955 Hz beep )",
+			"made": true
+		},
+		"us-horn": {
+			"file": "us-horn.ogg",
+			"seconds": 0.7,
+			"bytes": 11049,
+			"is": "F-16: horn, angle of attack at its limit ( 240 Hz )",
+			"loop": [
+				0.1,
+				0.6
+			],
+			"made": true
+		}
+	}
+}
