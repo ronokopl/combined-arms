@@ -1,0 +1,1 @@
+var e=null,t=()=>{(e??=r()).catch(()=>{})},n=()=>{let t=e??r();return e=null,t},r=()=>new Promise((e,t)=>{let n=new Worker(new URL(new URL(`build-worker-B7_c-2Ui.js`,import.meta.url).href,``+import.meta.url),{type:`module`});n.onmessage=t=>{n.terminate(),e(t.data)},n.onerror=e=>{n.terminate(),t(Error(`on foot, build: `+e.message))},n.postMessage({})});export{n,t};

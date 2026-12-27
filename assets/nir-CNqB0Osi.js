@@ -1,0 +1,1 @@
+import{Vt as e,ft as t,lt as n,rr as r,wn as i}from"./three.webgpu-B47Lllad.js";import{r as a,t as o}from"./sensors-D3vSjuNc.js";var s=(e,t)=>i(a.mode.equal(o.nvg),r(t),r(e)),c=(i,a=0)=>{let o=n(i,r(.5,.24,.06)),s=o.div(.2).max(1e-4).pow(1.25).mul(.28);return e(s,o.mul(.9).add(.13),t(a)).min(.7)};export{c as n,s as t};
