@@ -1,4 +1,4 @@
-import{Kn as e,M as t,_ as n,ft as r,jn as i,jt as a,lr as o,pt as s,qn as c,ur as l,y as u}from"./three.webgpu-B47Lllad.js";import{S as d}from"./three.core-Cpep-tJX.js";import{a as f,s as p}from"./constants-CWaKBDrf.js";import{d as m,f as h,h as g,p as _,u as v,w as y}from"./heat-BJi6sMg1.js";var b=o(`
+import{Kn as e,M as t,_ as n,ft as r,jn as i,jt as a,lr as o,pt as s,qn as c,ur as l,y as u}from"./three.webgpu-B47Lllad.js";import{S as d}from"./three.core-Cpep-tJX.js";import{a as f,s as p}from"./constants-CWaKBDrf.js";import{d as m,f as h,h as g,p as _,u as v,w as y}from"./heat-D34zm51b.js";var b=o(`
 fn tvH( x: u32 ) -> u32 { let v = x * 747796405u + 2891336453u; let w = ( ( v >> ( ( v >> 28u ) + 4u ) ) ^ v ) * 277803737u; return ( w >> 22u ) ^ w; }
 fn tvR1( i: i32, s: u32 ) -> f32 { return f32( tvH( bitcast<u32>( i ) + s * 1597334677u ) ) * 2.3283064e-10; }
 fn tvR2( p: vec2i, s: u32 ) -> f32 { return f32( tvH( bitcast<u32>( p.x ) + tvH( bitcast<u32>( p.y ) + s ) ) ) * 2.3283064e-10; }
